@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <RootNamespace>TenantHub.Domain</RootNamespace>
+  </PropertyGroup>
+
+  <!-- Domain has ZERO external NuGet dependencies by design.
+       All business rules live here with no infrastructure coupling. -->
+
+</Project>

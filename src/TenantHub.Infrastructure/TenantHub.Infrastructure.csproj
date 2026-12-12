@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <RootNamespace>TenantHub.Infrastructure</RootNamespace>
+  </PropertyGroup>
+
+  <!-- Infrastructure depends on Application (implements its interfaces)
+       and transitively on Domain. Never the other way around. -->
+  <ItemGroup>
+    <ProjectReference Include="..\TenantHub.Application\TenantHub.Application.csproj" />
+  </ItemGroup>
+
+</Project>
